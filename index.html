@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Master - Solusi Digital Terpercaya</title>
+    <link href="src/output.css" rel="stylesheet"></head>
+    <link rel="icon" href="src/img/logo.png" type="image/x-icon" sizes="16x16">
+    <script>
+        document.documentElement.classList.toggle(
+            "dark",
+            localStorage.theme === "dark" ||
+                (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
+            );
+    </script>
+<body>
+
+    <!-- header start -->
+    <header class="bg-transparent absolute top-0 left-0 w-full flex items-center z-10">
+        <div class="container ">
+            <div class="flex items-center justify-between relative">
+                <div class="flex items-center px-4">
+                    <a href="#" class="max-w-[120px] mx-4 py-4 transition duration-500 sm:mx-6">
+                        <img src="src/img/logo.png" alt="" class="w-7 h-7 object-cover">
+                    </a>
+                    <h1 class="font-mono text-primary font-bold">Project<span class="text-dark dark:text-white">Master</span></h1>
+                </div>
+                <div class="flex items-center px-4">
+                    <button id="hamburger" name="hamburger" type="button" class="block absolute right-4 lg:hidden">
+                        <span class="hamburger-line transition duration-300 ease-in-out origin-top-left"></span>
+                        <span class="hamburger-line transition duration-300 ease-in-out"></span>
+                        <span class="hamburger-line transition duration-300 ease-in-out origin-bottom-left "></span>
+                    </button>
+                    <nav id="nav-menu" class="hidden absolute py-5 bg-white shadow-lg rounded-lg max-w-[250px] w-full right-4 top-full lg:block lg:static lg:bg-transparent lg:max-w-full lg:shadow-none lg:rounded-none dark:bg-dark lg:dark:bg-transparent dark:shadow-slate-500">
+                        <ul class="block lg:flex">
+                            <li class="group">
+                                <a href="#home" class="nav-link font-semibold py-2 mx-4 px-3 text-dark flex dark:text-white hover:bg-primary/10 hover:rounded-lg hover:text-cyan-300 dark:hover:text-cyan-300 transition duration-500 ease-in-out">Beranda</a>
+                            </li>
+                            <li class="group">
+                                <a href="#about" class="nav-link font-semibold py-2 mx-4 px-3 text-dark flex dark:text-white hover:bg-primary/10 hover:rounded-lg hover:text-cyan-300 dark:hover:text-cyan-300 transition duration-500 ease-in-out ">tentang</a>
+                            </li>
+                            <li class="group">
+                                <a href="#portfolio" class="nav-link font-semibold py-2 mx-4 px-3 text-dark flex dark:text-white hover:bg-primary/10 hover:rounded-lg hover:text-cyan-300 dark:hover:text-cyan-300 transition duration-500 ease-in-out ">portfolio</a>
+                            </li>
+                            <li class="group">
+                                <a href="#clients" class="nav-link font-semibold py-2 mx-4 px-3 text-dark flex dark:text-white hover:bg-primary/10 hover:rounded-lg hover:text-cyan-300 dark:hover:text-cyan-300 transition duration-500 ease-in-out ">clients</a>
+                            </li>
+                            <li class="group">
+                                <a href="#blog" class="nav-link font-semibold py-2 mx-4 px-3 text-dark flex dark:text-white hover:bg-primary/10 hover:rounded-lg hover:text-cyan-300 dark:hover:text-cyan-300 transition duration-500 ease-in-out ">blog</a>
+                            </li>
+                            <li class="group">
+                                <a href="#contact" class="nav-link font-semibold py-2 mx-4 px-3 text-dark flex dark:text-white hover:bg-primary/10 hover:rounded-lg hover:text-cyan-300 dark:hover:text-cyan-300 transition duration-500 ease-in-out ">contact</a>
+                            </li>
+                            <li class="mt-3 lg:mt-0 flex items-center pl-8">    
+                            <div class="flex">
+                                <span class="mr-2 text-sm text-slate-500">light</span>
+                                <input type="checkbox" class="hidden" id="dark-toggle" >
+                                <label for="dark-toggle">
+                                    <div class="flex w-9 h-5 cursor-pointer items-center rounded-full bg-slate-500 p-1">
+                                        <div class="toggle-circle h-4 w-4 rounded-full bg-white transition duration-300 ease-in-out">
+
+                                        </div>
+                                    </div>
+                                </label>
+                                <span class="ml-2 text-sm text-slate-500">dark</span>
+                            </div>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header end -->
+
+
+    <!-- Hero start -->
+    <section id="home" class="pt-36 dark:bg-dark">
+        <div class="container">
+            <div class="flex flex-wrap">
+                <div class="w-full self-center px-4 lg:w-1/2">
+                    <h1 class="text-base font-semibold text-primary md:text-xl">Project Master 
+                        <span class="block font-bold text-dark text-4xl mt-1 lg:text-5xl dark:text-white">Solusi Digital untuk Kesuksesan Bisnis Anda</span></h1>
+                    <h2 class="font-medium text-primary text-lg mb-5 lg:text-2xl dark:text-white">Jasa Pembuatan Website</h2>
+                    <p class="font-medium text-secondary mb-10 leading-relaxed">Di ProjectMaster, kami memahami tantangan yang dihadapi pengusaha dan UMKM di era perkembangan teknologi saat ini. Itulah mengapa kami menawarkan solusi digital yang dirancang khusus untuk mengelola kinerja perusahaan Anda, mengembangkan aplikasi web kompleks, dan mendorong pertumbuhan UMKM Anda <span class="font-bold text-dark dark:text-white">Klik tombol dibawah ini bila tertarik</span> </p>
+                    <a href="#" class="text-base font-semibold text-gray-200 bg-primary py-3 px-8 rounded-full hover:shadow-lg hover:opacity-70 transition duration-300 ease-in-out">Contact Me</a>
+                </div>
+                <div class="w-full self-end px-4 lg:w-1/2">
+                    <div class="relative mt-10 lg:mt-0 lg:right-0">
+                        <img src="src/img/collab.jpg" alt="teamwork" class="relative z-10 max-w-ful mx-auto rounded-xl">
+                        <!-- <span class="absolute -bottom-8 left-1/2 -translate-x-1/2 md:scale-125"><svg width="400" height="400" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#155e75" d="M51.4,1.1C51.4,31.3,25.7,62.5,-2.3,62.5C-30.3,62.5,-60.5,31.3,-60.5,1.1C-60.5,-29,-30.3,-58,-2.3,-58C25.7,-58,51.4,-29,51.4,1.1Z" transform="translate(100 100) scale(1.1)" /></svg>
+                        </span> -->
+                    </div>
+                </div>
+      
+            </div>
+        </div> 
+    </section>
+    <!-- Hero end -->
+
+
+    <!-- Tentang start -->
+    <section id="about" class="pt-52 pb-32 dark:bg-dark">
+        <div class="container">
+            <div class="flex flex-wrap">
+                <div class="w-full self-end px-4 lg:w-1/2">
+                    <div class="relative mt-10 lg:mt-0 lg:left-0">
+                        <img src="src/img/2.jpg" alt="perjalanan" class="relative z-10 max-w-ful mx-auto rounded-xl">
+                        <!-- <span class="absolute -bottom-8 left-1/2 -translate-x-1/2 md:scale-125"><svg width="400" height="400" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#155e75" d="M51.4,1.1C51.4,31.3,25.7,62.5,-2.3,62.5C-30.3,62.5,-60.5,31.3,-60.5,1.1C-60.5,-29,-30.3,-58,-2.3,-58C25.7,-58,51.4,-29,51.4,1.1Z" transform="translate(100 100) scale(1.1)" /></svg>
+                        </span> -->
+                    </div>
+                </div>
+                <div class="w-full self-center px-4 lg:w-1/2">
+                    <h1 class="block font-bold text-dark text-4xl mt-1 lg:text-5xl dark:text-white">Perjalanan Kami</h1>
+                    <p class="font-medium text-secondary mb-10 mt-5 leading-relaxed">Project Master didirikan dengan visi untuk menjadi mitra terpercaya dalam mengembangkan solusi digital yang dapat meningkatkan efisiensi dan produktivitas bisnis. Tim kami terdiri dari para profesional yang berpengalaman dalam industri teknologi informasi.</p>
+                    <p class="font-medium text-secondary mb-10 leading-relaxed">Kami memahami bahwa setiap bisnis memiliki kebutuhan yang unik. Oleh karena itu, kami fokus pada pengembangan solusi yang disesuaikan dengan kebutuhan spesifik klien kami, baik itu untuk keperluan bisnis maupun akademis.</p>
+                    <h1 class="block font-semibold text-dark text-2xl mt-1 lg:text-2xl dark:text-white">Nilai-Nilai Kami</h1>
+                    <!-- Inovasi -->
+                    <div class="flex flex-row gap-10 mt-5">
+                        <div class="flex items-start gap-4 max-w-xs">
+                            <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center">
+                                <svg class="w-5 h-5 text-blue-500" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Renovate</title><path d="M7.598 0A1.7 1.7 0 0 0 6.37.465a1.71 1.71 0 0 0-.072 2.421l.002.002L8.91 5.65a.623.623 0 0 1-.025.891.625.625 0 0 1-.89-.027l-1.26-1.332a1.727 1.727 0 0 0-2.428-.073 1.71 1.71 0 0 0-.075 2.422v.002l1.88 1.988a.626.626 0 0 1-.026.891.623.623 0 0 1-.89-.027h-.003l-.685-.729-.014-.02a1.73 1.73 0 0 0-2.427-.073 1.71 1.71 0 0 0-.074 2.423l2.253 2.444.006.008.352.363q.004-.06.013-.117a1.75 1.75 0 0 0 .488 1.47l.141.143 1.29 1.28c.68.68 1.795.68 2.474 0l.523-.522 1.588-1.582 1.102-1.09 1.77-1.766 2.532-2.52v-.003a1.745 1.745 0 0 0 0-2.463l-.443-.442a1.295 1.295 0 0 1 1.576.202l1.057 1.054c.904.905.905 2.353.002 3.248v.002l-3.496 3.48h-.002c-.56.56-.56 1.477.004 2.03l.504.498-.676.674a.51.51 0 0 0-.031.69l.15.185h.008l2.488-2.49-.184-.15a.52.52 0 0 0-.357-.116.53.53 0 0 0-.334.15l-.648.647-.51-.504h-.002a.84.84 0 0 1 .004-1.201l3.494-3.48a2.88 2.88 0 0 0 .002-4.075l-1.06-1.056a1.88 1.88 0 0 0-1.33-.55c-.38 0-.76.116-1.083.343l-.564-.563a1.74 1.74 0 0 0-1.237-.508v-.002a2 2 0 0 0-.205.014l-.937-1.03-.008-.005-1.28-1.358L8.8.538A1.73 1.73 0 0 0 7.6.002ZM7.58.635a1.08 1.08 0 0 1 .756.344l2.63 2.778 1.278 1.353.744.82a1.7 1.7 0 0 0-.367.278l-3.91 3.895-3.606 3.587a1.8 1.8 0 0 0-.308.426l.01-.021-.094-.098-2.253-2.443-.004-.002a1.063 1.063 0 0 1 .042-1.522l.004-.002a1.08 1.08 0 0 1 1.527.041l.002.012.701.74a1.27 1.27 0 0 0 1.79.057 1.27 1.27 0 0 0 .056-1.79h-.002l-1.88-1.989v-.002a1.06 1.06 0 0 1 .042-1.522 1.08 1.08 0 0 1 1.533.045l1.256 1.33a1.27 1.27 0 0 0 1.791.057 1.27 1.27 0 0 0 .055-1.79h-.002l-2.61-2.763a1.06 1.06 0 0 1 .042-1.52A1.08 1.08 0 0 1 7.58.635m6.277 5.696c.143 0 .285.03.418.084a1.1 1.1 0 0 0-.418-.084m.44.096q.19.08.346.232a1.1 1.1 0 0 0-.346-.232m-9.52 7.732a1.8 1.8 0 0 0-.154.473 1.7 1.7 0 0 1 .154-.473m13.397 3.037-2.557 2.557 2.848 3.435q.065.075.14.15c.875.873 2.317.89 3.206 0a2.25 2.25 0 0 0-.152-3.33z"/></svg>                            </div>
+                            <div>
+                                <h3 class="text-base font-semibold text-gray-900 dark:text-white">Inovasi</h3>
+                                <p class="text-sm text-gray-600 dark:text-white">Selalu mencari solusi terbaik dan terkini</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 max-w-xs">
+                            <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center"">
+                                <svg class="w-5 h-5 text-blue-500" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Kualitas</title><path d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg>                            
+                            </div>
+                            <div>
+                                <h3 class="text-base font-semibold text-gray-900 dark:text-white">Kualitas</h3>
+                                <p class="text-sm text-gray-600 dark:text-white">Menjaga standar tertinggi dalam setiap proyek</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- tentang end -->
+
+
+    <!-- portfolio start -->
+     <section id="portfolio" class="pt-36 pb-16 bg-slate-100 dark:bg-slate-800">
+        <div class="container">
+            <div class="w-full px-4">
+                <div class="max-w-xl mx-auto text-center mb-16">
+                    <h4 class="font-semibold text-lg text-primary mb-2">Portfolio</h4>
+                    <h2 class="font-bold text-dark text-3xl mb-4 sm:text-4xl lg:text-5xl dark:text-white">Portfolio Project</h2>
+                    <p class="font-medium text-md text-secondary md:text-lg">Beberapa contoh proyek yang telah kami kerjakan untuk klien kami</p>
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-center items-center">
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-1.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary"> E-Commerce </a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">Serbaneka Accesoris</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Platform e-commerce untuk toko aksesoris dengan berbagai fitur penjualan dan manajemen produk.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">CodeIgniter3</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">MySql</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Bootstrap</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-1.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary"> E-Commerce </a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">Galvalum Store</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem penjualan online untuk produk galvalum dengan fitur katalog dan pemesanan.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">laravel2</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">InertiaJS</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">React</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-2.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary"> Mobile App </a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">Digital Attendance System</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Aplikasi absensi mobile dengan fitur geolocation dan laporan real-time.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Flutter</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">CodeIgniter 3</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Firebase</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-3.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary"> Company Profile </a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">MTP Law Firm</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Website profil perusahaan untuk firma hukum dengan layanan konsultasi online.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">CodeIgniter 3</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Bootstrap</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">MySQL</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-1.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">Education</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">E-Raport MTSN 4 Klaten</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem rapor elektronik untuk mempermudah proses penilaian dan pelaporan akademik.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">larave l2</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Tailwind CSS</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">MySQL</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-4.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">Education</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">SchoolMaster</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem manajemen sekolah terintegrasi untuk administrasi, penilaian, dan komunikasi.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">CodeIgniter 3</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Bootstrap</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">MySQL</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-1.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">HealthCare</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">PharmaSys</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem manajemen apotek untuk persediaan, penjualan dan laporan keuangan.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">CodeIgniter 3</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Jquery</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">MySQL</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-1.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">Finance</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">FinControl</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem manajemen keuangan dengan fitur pencatatan transaksi dan laporan.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">CodeIgniter 3</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Chart.js</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">MySQL</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-5.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">Education</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">PM Online</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Platform kursus online dengan sistem manajemen konten dan pendaftaran.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Laravel 12</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Vue.js</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">MySQL</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-6.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">Retail</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">POS SaaS</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem point of sale berbasis cloud dengan model SaaS untuk berbagai jenis bisnis.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Laravel 12</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">React</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">InertiaJs</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-1.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">Retail</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">VapeStorePOS</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem kasir khusus untuk toko vape dengan manajemen inventaris dan penjualan</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Laravel 12</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">TailwinCSS</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">MySQL</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-1.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">HealthCare</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">HealthcareAssessment</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem cerdas untuk penilaian kinerja dan kompetensi tenaga kesehatan.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Laravel 12</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">TailwinCSS</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">PostgreSQL</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-1.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">AI</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">FaceAttend</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem absensi menggunakan teknologi pengenalan wajah berbasis AI.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Pyhton</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Flask</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Booststrap</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-1.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">Education</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">Sistem Manajemen Karyawan Kampus AUB</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem manajemen kampus lengkap untuk administrasi akademik dan non-akademik.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Laravel</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">React</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">MySQL</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-1.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">Company Profile</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">Apindo Raya</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Website profil perusahaan untuk PT Aneka Product Indonesia Raya.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Wordpress</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">CSS</a>
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">JavaScript</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                    <div class="mb-12 p-4 outline-1 outline-primary rounded-lg">
+                        <div class="rounded-md shadow-md overflow-hidden mb-5">
+                            <img src="src/img/P-6.png" alt="Landing page" width="w-full">
+                        </div>
+                        <a class="text-sm font-bold bg-primary/20 py-2 px-4 rounded-lg text-primary">HealthCare</a>
+                        <h3 class="font-semibold text-xl text-dark mt-5 mb-3 dark:text-white">HealthMedika</h3>
+                        <p class="mb-5 font-medium text-base text-secondary">Sistem manajemen klinik untuk pengelolaan pasien, dokter, dan layanan medis yang dikelola dan didevelop oleh healthmedika serta kami selaku partner kerja sama dalam pengembangan maupun ekspansi.</p>
+                        <div class="flex">
+                            <a class="text-xs font-bold mr-5 outline-1 outline-primary text-dark dark:text-white py-2 px-2 rounded-lg hover:opacity-70">Partners</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+    <!-- end -->
+
+
+    <!-- Teknologi start -->
+     <section id="clients" class="pt-36 pb-32 bg-slate-800 dark:bg-slate-300">
+        <div class="container">
+            <div class="w-full px-4">
+                <div class="w-full px-4">
+                <div class="mx-auto text-center mb-16">
+                    <h2 class="font-bold text-neutral-200 text-3xl mb-4 sm:text-4xl lg:text-5xl dark:text-dark">Teknologi Yang Kami Gunakan</h2>
+                    <p class="font-medium text-md text-secondary md:text-lg ">Stack teknologi modern untuk membangun aplikasi yang handal, aman, dan berkinerja tinggi.</p>
+                </div>
+            </div>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8">
+                    <!-- Item Teknologi -->
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>React</title><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">React</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Next.js</title><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">Next.js</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Node.js</title><path d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">Node.js</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>TypeScript</title><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">TypeScript</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Tailwind CSS</title><path d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">Tailwind</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>MongoDB</title><path d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-1.032.284-2.056.51-3.07.417-.296.604-.463.85-.693a11.342 11.342 0 003.639-8.464c.01-.814-.103-1.662-.197-2.218zm-5.336 8.195s0-8.291.275-8.29c.213 0 .49 10.695.49 10.695-.381-.045-.765-1.76-.765-2.405z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">mongoDB</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>PostgreSQL</title><path d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">PostgreSQL</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Firebase</title><path d="M19.455 8.369c-.538-.748-1.778-2.285-3.681-4.569-.826-.991-1.535-1.832-1.884-2.245a146 146 0 0 0-.488-.576l-.207-.245-.113-.133-.022-.032-.01-.005L12.57 0l-.609.488c-1.555 1.246-2.828 2.851-3.681 4.64-.523 1.064-.864 2.105-1.043 3.176-.047.241-.088.489-.121.738-.209-.017-.421-.028-.632-.033-.018-.001-.035-.002-.059-.003a7.46 7.46 0 0 0-2.28.274l-.317.089-.163.286c-.765 1.342-1.198 2.869-1.252 4.416-.07 2.01.477 3.954 1.583 5.625 1.082 1.633 2.61 2.882 4.42 3.611l.236.095.071.025.003-.001a9.59 9.59 0 0 0 2.941.568q.171.006.342.006c1.273 0 2.513-.249 3.69-.742l.008.004.313-.145a9.63 9.63 0 0 0 3.927-3.335c1.01-1.49 1.577-3.234 1.641-5.042.075-2.161-.643-4.304-2.133-6.371m-7.083 6.695c.328 1.244.264 2.44-.191 3.558-1.135-1.12-1.967-2.352-2.475-3.665-.543-1.404-.87-2.74-.974-3.975.48.157.922.366 1.315.622 1.132.737 1.914 1.902 2.325 3.461zm.207 6.022c.482.368.99.712 1.513 1.028-.771.21-1.565.302-2.369.273a8 8 0 0 1-.373-.022c.458-.394.869-.823 1.228-1.279zm1.347-6.431c-.516-1.957-1.527-3.437-3.002-4.398-.647-.421-1.385-.741-2.194-.95.011-.134.026-.268.043-.4.014-.113.03-.216.046-.313.133-.689.332-1.37.589-2.025.099-.25.206-.499.321-.74l.004-.008c.177-.358.376-.719.61-1.105l.092-.152-.003-.001c.544-.851 1.197-1.627 1.942-2.311l.288.341c.672.796 1.304 1.548 1.878 2.237 1.291 1.549 2.966 3.583 3.612 4.48 1.277 1.771 1.893 3.579 1.83 5.375-.049 1.395-.461 2.755-1.195 3.933-.694 1.116-1.661 2.05-2.8 2.708-.636-.318-1.559-.839-2.539-1.599.79-1.575.952-3.28.479-5.072zm-2.575 5.397c-.725.939-1.587 1.55-2.09 1.856-.081-.029-.163-.06-.243-.093l-.065-.026c-1.49-.616-2.747-1.656-3.635-3.01-.907-1.384-1.356-2.993-1.298-4.653.041-1.19.338-2.327.882-3.379.316-.07.638-.114.96-.131l.084-.002c.162-.003.324-.003.478 0 .227.011.454.035.677.07.073 1.513.445 3.145 1.105 4.852.637 1.644 1.694 3.162 3.144 4.515z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">Firebase</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Laravel</title><path d="M23.642 5.43a.364.364 0 01.014.1v5.149c0 .135-.073.26-.189.326l-4.323 2.49v4.934a.378.378 0 01-.188.326L9.93 23.949a.316.316 0 01-.066.027c-.008.002-.016.008-.024.01a.348.348 0 01-.192 0c-.011-.002-.02-.008-.03-.012-.02-.008-.042-.014-.062-.025L.533 18.755a.376.376 0 01-.189-.326V2.974c0-.033.005-.066.014-.098.003-.012.01-.02.014-.032a.369.369 0 01.023-.058c.004-.013.015-.022.023-.033l.033-.045c.012-.01.025-.018.037-.027.014-.012.027-.024.041-.034H.53L5.043.05a.375.375 0 01.375 0L9.93 2.647h.002c.015.01.027.021.04.033l.038.027c.013.014.02.03.033.045.008.011.02.021.025.033.01.02.017.038.024.058.003.011.01.021.013.032.01.031.014.064.014.098v9.652l3.76-2.164V5.527c0-.033.004-.066.013-.098.003-.01.01-.02.013-.032a.487.487 0 01.024-.059c.007-.012.018-.02.025-.033.012-.015.021-.03.033-.043.012-.012.025-.02.037-.028.014-.01.026-.023.041-.032h.001l4.513-2.598a.375.375 0 01.375 0l4.513 2.598c.016.01.027.021.042.031.012.01.025.018.036.028.013.014.022.03.034.044.008.012.019.021.024.033.011.02.018.04.024.06.006.01.012.021.015.032zm-.74 5.032V6.179l-1.578.908-2.182 1.256v4.283zm-4.51 7.75v-4.287l-2.147 1.225-6.126 3.498v4.325zM1.093 3.624v14.588l8.273 4.761v-4.325l-4.322-2.445-.002-.003H5.04c-.014-.01-.025-.021-.04-.031-.011-.01-.024-.018-.035-.027l-.001-.002c-.013-.012-.021-.025-.031-.04-.01-.011-.021-.022-.028-.036h-.002c-.008-.014-.013-.031-.02-.047-.006-.016-.014-.027-.018-.043a.49.49 0 01-.008-.057c-.002-.014-.006-.027-.006-.041V5.789l-2.18-1.257zM5.23.81L1.47 2.974l3.76 2.164 3.758-2.164zm1.956 13.505l2.182-1.256V3.624l-1.58.91-2.182 1.255v9.435zm11.581-10.95l-3.76 2.163 3.76 2.163 3.759-2.164zm-.376 4.978L16.21 7.087 14.63 6.18v4.283l2.182 1.256 1.58.908zm-8.65 9.654l5.514-3.148 2.756-1.572-3.757-2.163-4.323 2.489-3.941 2.27z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">Laravel</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>GitHub</title><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                        <span class="text-sm text-white dark:text-dark">Github</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Docker</title><path d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">Docker</span>
+                    </div>                    
+                    <div class="flex flex-col items-center">
+                        <svg role="img" class="w-12 h-12 mb-2 fill-current text-white dark:text-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Bootstrap</title><path d="M11.77 11.24H9.956V8.202h2.152c1.17 0 1.834.522 1.834 1.466 0 1.008-.773 1.572-2.174 1.572zm.324 1.206H9.957v3.348h2.231c1.459 0 2.232-.585 2.232-1.685s-.795-1.663-2.326-1.663zM24 11.39v1.218c-1.128.108-1.817.944-2.226 2.268-.407 1.319-.463 2.937-.42 4.186.045 1.3-.968 2.5-2.337 2.5H4.985c-1.37 0-2.383-1.2-2.337-2.5.043-1.249-.013-2.867-.42-4.186-.41-1.324-1.1-2.16-2.228-2.268V11.39c1.128-.108 1.819-.944 2.227-2.268.408-1.319.464-2.937.42-4.186-.045-1.3.968-2.5 2.338-2.5h14.032c1.37 0 2.382 1.2 2.337 2.5-.043 1.249.013 2.867.42 4.186.409 1.324 1.098 2.16 2.226 2.268zm-7.927 2.817c0-1.354-.953-2.333-2.368-2.488v-.057c1.04-.169 1.856-1.135 1.856-2.213 0-1.537-1.213-2.538-3.062-2.538h-4.16v10.172h4.181c2.218 0 3.553-1.086 3.553-2.876z"/></svg>
+                        <span class="text-sm text-white dark:text-dark">Bootstrap</span>
+                    </div>                    
+            </div>
+        </div>
+     </section>
+    <!-- teknologi end -->
+
+     <!-- services start -->
+    <section id="services" class="pt-36 pb-16 bg-slate-100 dark:bg-dark">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md p-6 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 w-10 h-10 flex items-center justify-center rounded-md mb-4">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M4 3a2 2 0 00-2 2v3h16V5a2 2 0 00-2-2H4zM18 10H2v5a2 2 0 002 2h12a2 2 0 002-2v-5z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-1 dark:text-white">Website Perusahaan</h3>
+                    <p class="text-sm text-gray-600">Tampilkan profil perusahaan Anda dengan website profesional</p>
+                </div>
+
+                <div class="bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md p-6 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 w-10 h-10 flex items-center justify-center rounded-md mb-4">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M16 6a1 1 0 00-1-1H5a1 1 0 00-1 1v1h12V6zM4 8v7a2 2 0 002 2h8a2 2 0 002-2V8H4z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-1 dark:text-white">Portal E-Commerce</h3>
+                    <p class="text-sm text-gray-600">Jual produk Anda secara online dengan platform e-commerce</p>
+                </div>
+
+                <div class="bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md p-6 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 w-10 h-10 flex items-center justify-center rounded-md mb-4">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h8l6-6V5a2 2 0 00-2-2H4z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-1 dark:text-white">Sistem CMS</h3>
+                    <p class="text-sm text-gray-600">Kelola konten website dengan mudah tanpa pengetahuan teknis</p>
+                </div>
+
+                <div class="bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md p-6 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 w-10 h-10 flex items-center justify-center rounded-md mb-4">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M3 3h2v14H3V3zm6 4h2v10H9V7zm6 6h2v4h-2v-4z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-1 dark:text-white">Dashboard Analitik</h3>
+                    <p class="text-sm text-gray-600">Visualisasi data untuk pengambilan keputusan yang lebih baik</p>
+                </div>
+            </div>
+
+            <div>
+            <h2 class="text-3xl font-bold mb-4">
+                <span class="text-sky-500">Aplikasi Web</span> <span class="text-gray-900 dark:text-white">Custom</span>
+            </h2>
+            <p class="text-gray-700 mb-8 leading-relaxed">
+                Kami membangun aplikasi web yang disesuaikan dengan kebutuhan spesifik bisnis Anda. Dengan teknologi modern dan desain yang responsif, aplikasi web kami dapat diakses dari berbagai perangkat.
+            </p>
+
+            <div class="space-y-5">
+                <div class="flex items-start space-x-4 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                <div class="bg-blue-100 text-blue-500 p-2 rounded-md">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M4 4h12v2H4V4zm0 4h8v2H4V8zm0 4h12v2H4v-2zm0 4h8v2H4v-2z"/></svg>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-900 dark:text-white">Responsif dan Modern</h4>
+                    <p class="text-sm text-gray-600">Desain yang menarik dan berfungsi pada semua ukuran layar</p>
+                </div>
+                </div>
+                
+                <div class="flex items-start space-x-4 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                <div class="bg-blue-100 text-blue-500 p-2 rounded-md">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a8 8 0 108 8 8 8 0 00-8-8zm1 11h-2V9h2zm0-4h-2V7h2z"/></svg>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-900 dark:text-white">Performa Tinggi</h4>
+                    <p class="text-sm text-gray-600">Aplikasi yang cepat dan efisien untuk pengalaman pengguna optimal</p>
+                </div>
+                </div>
+
+                <div class="flex items-start space-x-4 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                <div class="bg-blue-100 text-blue-500 p-2 rounded-md">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2C6.13 2 2 4 2 7v6c0 3 4.13 5 8 5s8-2 8-5V7c0-3-4.13-5-8-5z"/></svg>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-900 dark:text-white">Keamanan Terjamin</h4>
+                    <p class="text-sm text-gray-600">Mengimplementasikan standar keamanan terbaik untuk melindungi data</p>
+                </div>
+                </div>
+            </div>
+
+            <div class="mt-8">
+                <a href="#" class="inline-flex items-center px-5 py-3 bg-sky-500 hover:bg-sky-600 text-white font-medium rounded-lg text-sm shadow-md transition">
+                Konsultasikan Kebutuhan Anda
+                <svg class="w-4 h-4 ml-2" fill="currentColor" viewBox="0 0 20 20"><path d="M10 3l7 7-7 7v-4H3v-6h7V3z"/></svg>
+                </a>
+            </div>
+            </div>
+        </div>
+    </section>
+    <!-- services end -->
+
+    <!-- services 2 start -->
+    <section id="services" class="pt-36 pb-16 bg-slate-100 dark:bg-dark">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            <div>
+                <h2 class="text-3xl font-bold mb-4">
+                    <span class="text-sky-500">Sistem</span> <span class="text-gray-900 dark:text-white">Manajemen</span> <span class="text-sky-500">Terintegrasi</span>
+                </h2>
+                <p class="text-gray-700 mb-8 leading-relaxed">
+                   Solusi kami membantu mengelola dan mengotomatiskan proses bisnis Anda, meningkatkan efisiensi dan produktivitas.
+                </p>
+
+                <div class="space-y-5">
+                    <div class="flex items-start space-x-4 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 p-2 rounded-md">
+                        <svg role="img" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Cachet</title><path d="M11.746.254C5.265.254 0 5.519 0 12c0 6.481 5.265 11.746 11.746 11.746 6.482 0 11.746-5.265 11.746-11.746 0-1.44-.26-2.82-.734-4.097l-.264-.709-1.118 1.118.1.288c.373 1.064.575 2.207.575 3.4a10.297 10.297 0 01-10.305 10.305A10.297 10.297 0 011.441 12 10.297 10.297 0 0111.746 1.695c1.817 0 3.52.47 5.002 1.293l.32.178 1.054-1.053-.553-.316A11.699 11.699 0 0011.746.254zM22.97.841l-13.92 13.92-3.722-3.721-1.031 1.03 4.752 4.753L24 1.872z"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900 dark:text-white">Automisasi Proses</h4>
+                        <p class="text-sm text-gray-600">Mengurangi pekerjaan manual dan meningkatkan akurasi</p>
+                    </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 p-2 rounded-md">
+                        <svg role="img" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Cachet</title><path d="M11.746.254C5.265.254 0 5.519 0 12c0 6.481 5.265 11.746 11.746 11.746 6.482 0 11.746-5.265 11.746-11.746 0-1.44-.26-2.82-.734-4.097l-.264-.709-1.118 1.118.1.288c.373 1.064.575 2.207.575 3.4a10.297 10.297 0 01-10.305 10.305A10.297 10.297 0 011.441 12 10.297 10.297 0 0111.746 1.695c1.817 0 3.52.47 5.002 1.293l.32.178 1.054-1.053-.553-.316A11.699 11.699 0 0011.746.254zM22.97.841l-13.92 13.92-3.722-3.721-1.031 1.03 4.752 4.753L24 1.872z"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900 dark:text-white">Integrasi Data</h4>
+                        <p class="text-sm text-gray-600">Menghubungkan berbagai sumber data untuk informasi yang lebih baik</p>
+                    </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 p-2 rounded-md">
+                        <svg role="img" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Cachet</title><path d="M11.746.254C5.265.254 0 5.519 0 12c0 6.481 5.265 11.746 11.746 11.746 6.482 0 11.746-5.265 11.746-11.746 0-1.44-.26-2.82-.734-4.097l-.264-.709-1.118 1.118.1.288c.373 1.064.575 2.207.575 3.4a10.297 10.297 0 01-10.305 10.305A10.297 10.297 0 011.441 12 10.297 10.297 0 0111.746 1.695c1.817 0 3.52.47 5.002 1.293l.32.178 1.054-1.053-.553-.316A11.699 11.699 0 0011.746.254zM22.97.841l-13.92 13.92-3.722-3.721-1.031 1.03 4.752 4.753L24 1.872z"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900 dark:text-white">Laporan Realtime</h4>
+                        <p class="text-sm text-gray-600">Akses mudah ke laporan dan analisis untuk pengambilan keputusan yang cepat</p>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="mt-8">
+                    <a href="#" class="inline-flex items-center px-5 py-3 bg-sky-500 hover:bg-sky-600 text-white font-medium rounded-lg text-sm shadow-md transition">
+                    Disukusikan Kebutuhan Anda
+                    <svg class="w-4 h-4 ml-2" fill="currentColor" viewBox="0 0 20 20"><path d="M10 3l7 7-7 7v-4H3v-6h7V3z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md p-6 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 w-10 h-10 flex items-center justify-center rounded-md mb-4">
+                    <svg role="img" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Databricks</title><path d="M.95 14.184L12 20.403l9.919-5.55v2.21L12 22.662l-10.484-5.96-.565.308v.77L12 24l11.05-6.218v-4.317l-.515-.309L12 19.118l-9.867-5.653v-2.21L12 16.805l11.05-6.218V6.32l-.515-.308L12 11.974 2.647 6.681 12 1.388l7.76 4.368.668-.411v-.566L12 0 .95 6.27v.72L12 13.207l9.919-5.55v2.26L12 15.52 1.516 9.56l-.565.308Z"/></svg>                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-1 dark:text-white">Database Management</h3>
+                    <p class="text-sm text-gray-600">Pengelolaan database yang aman dan efisien untuk bisnis Anda</p>
+                </div>
+
+                <div class="bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md p-6 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 w-10 h-10 flex items-center justify-center rounded-md mb-4">
+                    <svg role="img" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>XDA Developers</title><path d="M13.84 3.052V0h7.843v17.583H13.84v-3.024h4.591V3.052zM5.569 14.53V3.024h4.592V0H2.318v17.583H6.98L10.16 24v-9.483z"/></svg>                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-1 dark:text-white">API Developer</h3>
+                    <p class="text-sm text-gray-600">Membangun API yang kuat untuk integrasi sistem yang mulus</p>
+                </div>
+
+                <div class="bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md p-6 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 w-10 h-10 flex items-center justify-center rounded-md mb-4">
+                    <svg role="img" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>D-Wave Systems</title><path d="M10.1062 12.0046c0 1.5815-1.2842 2.8636-2.8685 2.8636-1.5842 0-2.8684-1.282-2.8684-2.8636 0-1.5815 1.2842-2.8635 2.8684-2.8635 1.5843 0 2.8685 1.2821 2.8685 2.8635zM7.2377 0C5.6536 0 4.3693 1.2817 4.3693 2.8628s1.2842 2.8629 2.8684 2.8629c1.5842 0 2.8685-1.2817 2.8685-2.8629C10.1062 1.2817 8.822 0 7.2377 0zm9.5246 18.2781c-1.5838 0-2.8677 1.2764-2.8677 2.8636 0 1.5763 1.2835 2.8583 2.8677 2.8583 1.5845 0 2.8684-1.282 2.8684-2.8583 0-1.5872-1.2843-2.8636-2.8684-2.8636zm-2.8685-6.2735c0-1.5815 1.2842-2.8635 2.8685-2.8635 1.5842 0 2.8684 1.282 2.8684 2.8635 0 1.5815-1.2842 2.8636-2.8684 2.8636-1.5843 0-2.8685-1.282-2.8685-2.8636zm.5 0c0 1.3033 1.0625 2.3636 2.3685 2.3636s2.3684-1.0603 2.3684-2.3636c0-1.3032-1.0624-2.3635-2.3684-2.3635s-2.3685 1.0603-2.3685 2.3635z"/></svg>                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-1 dark:text-white">Sistem Monitoring</h3>
+                    <p class="text-sm text-gray-600">Pantau kinerja sistem dan aplikasi Anda secara real-time</p>
+                </div>
+
+                <div class="bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md p-6 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1 cursor-pointer">
+                    <div class="bg-blue-100 text-blue-500 w-10 h-10 flex items-center justify-center rounded-md mb-4">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M3 3h2v14H3V3zm6 4h2v10H9V7zm6 6h2v4h-2v-4z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-1 dark:text-white">Businnes intelligence</h3>
+                    <p class="text-sm text-gray-600">Alat analisis untuk membantu pengambilan keputusan berbasis data</p>
+                </div>
+            </div> 
+        </div>
+    </section>
+    <!-- services 2 end -->
+
+    <!-- Tim Kami start -->
+     <section id="blog" class="pt-36 pb-16 bg-slate-100 dark:bg-slate-800">
+        <div class="container">
+            <div class="w-full px-4">
+                <div class="max-w-xl mx-auto text-center mb-16">
+                    <h4 class="font-semibold text-lg text-primary mb-2">Blog</h4>
+                    <h2 class="font-bold text-dark text-3xl mb-4 sm:text-4xl lg:text-5xl dark:text-white">Blog saya</h2>
+                    <p class="font-medium text-md text-secondary md:text-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores expedita sequi esse corrupti officia, molestiae natus eligendi nam!</p>
+                </div>
+                <div class="flex flex-wrap">
+                    <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden mb-10 dark:bg-slate-800">
+                            <img src="src/img/P-1.png" alt="Cofounder" class="w-full" />
+                            <div class="py-8 px-6">
+                                <h3 class="block mb-3 font-semibold text-xl text-dark dark:text-white">Muhammad Sholahudin</h3>
+                                <p class="font-medium text-base text-secondary mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, delectus!</p>
+                                <a href="#" class="font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-70 truncate">Baca Selengkapnya</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden mb-10 dark:bg-slate-800">
+                            <img src="src/img/P-1.png" alt="CEO" class="w-full" />
+                            <div class="py-8 px-6">
+                                <h3 class="block mb-3 font-semibold text-xl text-dark dark:text-white">Anggit Hardiyanto</h3>
+                                <p class="font-medium text-base text-secondary mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, delectus!</p>
+                                <a href="#" class="font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-70 truncate">Baca Selengkapnya</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden mb-10 dark:bg-slate-800">
+                            <img src="src/img/P-1.png" alt="Marketing" class="w-full" />
+                            <div class="py-8 px-6">
+                                <h3 class="block mb-3 font-semibold text-xl text-dark dark:text-white">Hafidz Atsal</h3>
+                                <p class="font-medium text-base text-secondary mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, delectus!</p>
+                                <a href="#" class="font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-70 truncate">Baca Selengkapnya</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full px-4 lg:w-1/2 xl:1/3">
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden mb-10 dark:bg-slate-800">
+                            <img src="src/img/P-1.png" alt="Marketing" class="w-full" />
+                            <div class="py-8 px-6">
+                                <h3 class="block mb-3 font-semibold text-xl text-dark dark:text-white">Taufiq Fadhly</h3>
+                                <p class="font-medium text-base text-secondary mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, delectus!</p>
+                                <a href="#" class="font-medium text-sm text-white bg-primary py-2 px-4 rounded-lg hover:opacity-70 truncate">Baca Selengkapnya</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+    <!-- team end -->
+
+
+    <!-- contact start -->
+     <section class="pt-36 pb-32 dark:bg-slate-800" id="contact">
+        <div class="container">
+            <div class="w-full px-4">
+                <div class="w-full px-4">
+                <div class="max-w-xl mx-auto text-center mb-16">
+                    <h4 class="font-semibold text-lg text-primary mb-2">Contact</h4>
+                    <h2 class="font-bold text-dark text-3xl mb-4 sm:text-4xl lg:text-5xl dark:text-white">Hubungi kami</h2>
+                    <p class="font-medium text-md text-secondary md:text-lg">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel, nemo!</p>
+                </div>
+                </div>
+                <form>
+                    <div class="w-full lg:w-2/3 lg:mx-auto">
+
+                        <div class="w-full px-4 mb-8">
+                            <label for="name" class="text-base font-bold text-primary">nama</label>
+                            <input type="text" id="name" class="w-full bg-slate-200 text-dark p-3 rounded-md focus:outline-none focus:ring-primary focus:ring-1 focus:border-primary">
+                        </div>
+                        <div class="w-full px-4 mb-8">
+                            <label for="email" class="text-base font-bold text-primary">email</label>
+                            <input type="text" id="email" class="w-full bg-slate-200 text-dark p-3 rounded-md focus:outline-none focus:ring-primary focus:ring-1 focus:border-primary">
+                        </div>
+                        <div class="w-full px-4 mb-8">
+                            <label for="message" class="text-base font-bold text-primary">Pesan</label>
+                            <textarea type="text" id="message" class="w-full bg-slate-200 text-dark p-3 rounded-md focus:outline-none focus:ring-primary focus:ring-1 focus:border-primary h-32"></textarea>
+                        </div>
+                        <div class="w-full px-4">
+                            <button class="text-base font-semi-bold text-white bg-primary py-3 px-8 rounded-full w-full hover:opacity-80 hover:shadow-lg transition duration-500 ">Kirim</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+     </section>
+    <!-- contact end -->
+
+
+    <!-- footer start -->
+     <footer class="bg-dark pt-24 pb-12">
+        <div class="container">
+            <div class="flex flex-wrap">
+                <div class="w-full px-4 mb-12 text-slate-300 font-medium md:w-1/3">
+                    <h2 class="font-bold text-4xl text-white mb-5">Project Master</h2>
+                    <h3 class="font-bold text-2xl mb-2">Hubungi kami</h3>
+                    <p>admin@projectmaster.id</p>
+                    <p>Cabeyan, Carikan, Kec. Juwiring, Klaten, Jawa Tengah</p>
+                </div>
+                <div class="w-full px-4 mb-12 md:w-1/3">
+                    <h3 class="font-semibold text-xl text-white mb-5">Layanan</h3>
+                    <ul class="text-slate-300">
+                        <li>
+                            <a href="#portfolio" class="inline-block text-base hover:text-primary mb-3">aplikasi web</a>
+                        </li>
+                        <li>
+                            <a href="#portfolio" class="inline-block text-base hover:text-primary mb-3">sistem manajemen</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full px-4 mb-12 md:w-1/3">
+                    <h3 class="font-semibold text-xl text-white mb-5">Tautan</h3>
+                    <ul class="text-slate-300">
+                        <li>
+                            <a href="#home" class="inline-block text-base hover:text-primary mb-3">Beranda</a>
+                        </li>
+                        <li>
+                            <a href="#about" class="inline-block text-base hover:text-primary mb-3">Tentang saya</a>
+                        </li>
+                        <li>
+                            <a href="#portfolio" class="inline-block text-base hover:text-primary mb-3">Poprtfolio</a>
+                        </li>
+                        <li>
+                            <a href="#client" class="inline-block text-base hover:text-primary mb-3">Clients</a>
+                        </li>
+                        <li>
+                            <a href="#contact" class="inline-block text-base hover:text-primary mb-3">Contact</a>
+                        </li>
+                        <li>
+                            <a href="#blog" class="inline-block text-base hover:text-primary mb-3">Blog</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="w-full pt-10 border-t border-slate-700">
+                <div class="flex items-center justify-center mb-5">
+                        <!-- youtube -->
+                         <a href="https://youtube.com/@muhammadsholahudin9753?si=vbuErZKr4s17RJlk" target="_blank" class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 text-slate-300 hover:border-primary hover:bg-primary hover:text-white">
+                            <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>YouTube</title><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                         </a>
+
+                         <!-- instagram -->
+                         <a href="https://www.instagram.com/_shlhdin/#" target="_blank" class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 text-slate-300 hover:border-primary hover:bg-primary hover:text-white">
+                            <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Instagram</title><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+                         </a>
+
+                         <!-- github -->
+                         <a href="https://github.com/ahmadshol" target="_blank" class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 text-slate-300 hover:border-primary hover:bg-primary hover:text-white">
+                            <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>GitHub</title><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>                         
+                        </a>
+
+                        <!-- email -->
+                         <a href="https.//gmail.com" target="_blank" class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-slate-300 text-slate-300 hover:border-primary hover:bg-primary hover:text-white">
+                            <svg role="img" width="20" class="fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Gmail</title><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>                         
+                        </a>
+                </div>
+                <p class="font-medium text-xs text-slate-500 text-center">Dibuat Oleh <a href="https://www.instagram.com/_maaddinn/#" target="_blank" class="font-bold text-primary">Muhammad sholahudin</a> dengan sepenuh <span class="text-pink-500">❤</span>. Menggunakan <a href="https://tailwindcss.com/" target="_blank" class="font-bold text-sky-500">Tailwind</a>.</p>
+            </div>
+        </div>
+     </footer>
+    <!-- footer end -->
+
+
+    <!-- Back top start -->
+    <a href="#home" id="to-top" class="h-14 w-14 bg-primary rounded-full fixed z-[9999] bottom-4 right-4 p-4 justify-center items-center hover:animate-pulse hidden">
+        <span class="block w-5 h-5 border-t-2 border-l-2 rotate-45 mt-2"></span>
+    </a>
+    <!-- Back top end -->
+
+
+<script src="src/js/script.js"></script>    
+</body>
+</html>
